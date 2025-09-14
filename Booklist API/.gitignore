@@ -32,7 +32,7 @@ MANIFEST
 # VS Code
 .vscode/
 
-# Файлы окружения (никогда не коммитьте секреты!)
+# Файлы окружения
 .env
 .env.production
 

@@ -9,8 +9,6 @@ engine = create_engine(
     connect_args={"check_same_thread": False}
 )
 
-# Создаем фабрику сессий
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
-# Базовый класс для моделей
 Base = declarative_base()
